@@ -1,0 +1,19 @@
+{
+  "name": "eckobean-signaling-server",
+  "version": "1.0.0",
+  "description": "WebSocket signaling server for EckoCare video calls",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "websocket",
+    "signaling",
+    "webrtc"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ws": "^8.0.0"
+  }
+}
